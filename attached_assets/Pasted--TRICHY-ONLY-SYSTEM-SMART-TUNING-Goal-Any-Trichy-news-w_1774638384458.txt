@@ -1,0 +1,314 @@
+🧠 TRICHY-ONLY SYSTEM (SMART TUNING)
+🎯 Goal
+
+👉 “Any Trichy news → within minutes publish + reel ready”
+
+⚙️ 1. HYPER-LOCAL INPUT ENGINE
+🔥 முக்கியம்
+
+Google News மட்டும் போதாது
+👉 Keywords smartா இருக்கணும்
+
+🔹 Primary keywords
+Trichy
+Tiruchirappalli
+🔹 Area keywords (VERY IMPORTANT)
+
+👉 இது தான் game changer:
+
+Srirangam
+Thillai Nagar
+Chatram
+KK Nagar
+Woraiyur
+Ponmalai
+Airport
+Samayapuram
+💡 Logic
+if news contains ANY of above → accept
+else → reject
+
+👉 இதனால் noise 70% குறையும் 🔥
+
+⚙️ 2. CONTEXT FILTER (ADVANCED)
+🔹 Problem:
+
+Sometimes “Trichy” mention இருக்கும்… but actual news irrelevant
+
+🔹 Solution:
+
+👉 Context check:
+
+if Trichy mentioned in headline OR first 2 lines → OK
+else → skip
+
+👉 இது fake relevance avoid பண்ணும்
+
+⚙️ 3. CATEGORY AUTO-DETECT
+🎯 Categories (fix பண்ணிக்கோ)
+விபத்து (Accident)
+குற்றம் (Crime)
+அரசியல் (Politics)
+பொது (General)
+அவசரம் (Breaking)
+💡 Logic
+if contains (accident, death, injured) → விபத்து
+if contains (arrest, police, murder) → குற்றம்
+if contains (minister, govt) → அரசியல்
+⚙️ 4. TITLE INTELLIGENCE (VERY IMPORTANT 🔥)
+
+👉 Title தான் viral ஆகும்
+
+💡 Structure:
+[Area] + [Shock element] + [Main info]
+Example:
+
+👉 “சத்திரம் அருகே விபத்து… 2 பேர் பலி”
+👉 “ஸ்ரீரங்கத்தில் அதிர்ச்சி சம்பவம்…”
+
+🔥 Rule:
+
+👉 Area name ALWAYS include பண்ணு
+👉 இது local audience hook 🔥
+
+⚙️ 5. CONTENT STYLE (TRICHY TOUCH)
+🎯 Must include:
+Exact location
+மக்கள் impact
+போலீஸ் / அதிகாரிகள் info
+💡 சேர்க்கணும்:
+
+👉 “இந்த சம்பவம் அந்த பகுதி மக்களிடம்…”
+👉 “போக்குவரத்து பாதிப்பு ஏற்பட்டது…”
+
+👉 இது article real feel கொடுக்கும்
+
+⚙️ 6. IMAGE LOGIC (LOCAL BRAND)
+🔥 முக்கியம்
+
+👉 Generic image வேண்டாம்
+👉 Scene based இருக்கணும்
+
+💡 Example:
+Accident → road + police + crowd
+Crime → police + night tone
+Politics → leader + crowd
+
+👉 Always include:
+
+Rockfort logo
+Breaking banner
+⚙️ 7. REELS SCRIPT STYLE
+🎯 Tone:
+
+👉 Fast + பேசுற மாதிரி
+
+💡 Structure:
+
+👉 Hook
+👉 What happened
+👉 Where
+👉 Impact
+
+Example flow:
+“திருச்சியில் இப்போ நடந்த சம்பவம் பெரிய அதிர்ச்சியாப் போயிருக்கு…
+
+சத்திரம் பகுதியில்…”
+⚙️ 8. SPEED MODE (BREAKING SYSTEM)
+🔥 இரு mode வைக்கணும்:
+🟥 Breaking Mode
+30–50 words
+Fast publish (1–2 min)
+🟩 Full Mode
+300+ words
+Detailed article
+💡 Logic
+if accident/death → breaking first
+→ then full article update
+⚙️ 9. DAILY CONTENT FLOW
+
+👉 Target:
+
+5–10 posts per day
+3–5 reels
+
+👉 Over spam வேண்டாம்
+👉 Quality maintain பண்ணு
+
+⚠️ 10. RISK CONTROL (VERY IMPORTANT)
+🔴 Auto block:
+Religion sensitive
+Fake rumors
+Unverified deaths
+💡 Logic:
+if sensitive → hold queue
+🚀 FINAL SYSTEM FLOW
+News → Trichy filter → Context check →
+Category detect → AI generate →
+Split →
+
+→ CMS publish  
+→ Image create  
+→ Reel create  
+🔥 REAL ADVANTAGE
+
+Bro straightா சொல்லுறேன் 👇
+
+👉 நீ இப்படி hyper-local system build பண்ணினா
+
+Big media slow
+நீ fast
+
+👉 நீ தான் Trichy breaking source ஆகிடுவே 🔥
+
+🔥 1. PERFECT TAMIL VIRAL TITLE GENERATOR RULES
+🧠 Formula (Golden Rule)
+
+👉
+
+[Area] + [Shock / Emotion] + [Core Event]
+⚡ Power Words (mix & match)
+
+👉 Shock:
+
+அதிர்ச்சி
+பரபரப்பு
+பயங்கரம்
+அதிரடி
+
+👉 Emotion:
+
+மக்கள் பதற்றம்
+பரிதாபம்
+பரபரப்பு
+
+👉 Action:
+
+விபத்து
+கைது
+தீ விபத்து
+மோதல்
+🎯 Title Patterns (use these)
+Pattern 1 (Breaking)
+[Area] பகுதியில் [Event]… [Impact]
+
+👉 Example:
+“சத்திரம் பகுதியில் விபத்து… 2 பேர் பலி”
+
+Pattern 2 (Shock Hook)
+[Area]யில் அதிர்ச்சி… [What happened]
+
+👉 “ஸ்ரீரங்கத்தில் அதிர்ச்சி… வீட்டில் மர்ம மரணம்”
+
+Pattern 3 (Curiosity)
+திருச்சியில் நடந்தது என்ன…? [Event hint]
+Pattern 4 (Fear Trigger)
+[Area] மக்கள் பதற்றம்… [Reason]
+🚫 Avoid
+
+❌ Too long
+❌ English overload
+❌ No area mention
+
+💡 Final Rule
+
+👉 Title பார்த்தவுடன்:
+“என்ன நடந்தது?”ன்னு click பண்ணணும் 🔥
+
+🎬 2. REELS SCRIPT TEMPLATE (COPY PASTE)
+
+👉 இது direct use பண்ணு 👇
+
+Writing
+
+திருச்சியில் இப்போ நடந்த ஒரு சம்பவம் பெரிய அதிர்ச்சியாப் போயிருக்கு…
+
+[Area] பகுதியில் இன்று [time reference] நடந்த இந்த சம்பவத்தில்,
+[what happened short].
+
+இந்த சம்பவத்தால் அந்த பகுதியில் மக்கள் பெரும் பதற்றத்தில் இருக்காங்க.
+
+தகவல் கிடைத்தவுடன் போலீசார் சம்பவ இடத்துக்கு வந்து விசாரணை தொடங்கியிருக்காங்க.
+
+மேலும் தகவல்கள் விரைவில் வெளியாகும்…
+
+🔥 Upgrade lines (optional add)
+
+👉 Urgency:
+
+“சம்பவம் நடந்த இடத்தில் பரபரப்பு நிலவி வருகிறது…”
+
+👉 Emotional:
+
+“இந்த சம்பவம் அந்த பகுதி மக்களை கவலையடைய வைத்திருக்கிறது…”
+🎯 Voice style
+
+👉 Speed: fast
+👉 Tone: serious + engaging
+👉 Length: 20–30 sec
+
+🎨 3. IMAGE PROMPT SYSTEM (CONSISTENT BRAND)
+🧠 Base Template (ALWAYS SAME)
+
+👉 இதை never change:
+
+Create a 9:16 vertical premium news poster.
+
+Background: solid black.
+Design: gold geometric overlay with sharp edges.
+Top center: Trichy Insight Rockfort temple logo in gold.
+Below logo: bright red banner with bold white text "BREAKING NEWS".
+
+Center: realistic scene image related to the news (no text inside this image box).
+
+Lighting: dramatic, cinematic, high contrast.
+
+Style: professional, premium black and gold news theme.
+🔥 Dynamic Add-on (news based)
+
+👉 இத மட்டும் change பண்ணு:
+
+Accident:
+Scene: road accident, damaged bike, police, crowd, night lights, realistic
+Crime:
+Scene: police investigation, night, tense atmosphere, street lighting
+Fire:
+Scene: fire flames, smoke, fire truck, emergency response
+Politics:
+Scene: politician speaking, crowd, stage, banners
+💡 Final Prompt Structure
+[Base Template]
+
++ 
+
+[Scene based on news]
+
++ 
+
+No text inside center image box.
+Clean composition.
+⚡ PRO LEVEL CONSISTENCY TRICK
+
+👉 Always same:
+
+Logo position
+Banner
+Color
+
+👉 Only change:
+
+Center image
+
+👉 Result:
+👉 Brand recognition 💯
+
+🔥 FINAL
+
+Bro இப்ப உன்னிடம் 👇 இருக்குது:
+
+✅ Viral title formula
+✅ Reels script template
+✅ Image prompt system
+
+👉 இதோட நீ full automation போனா
+👉 Output consistent + viral ready 🔥

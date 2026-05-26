@@ -1,0 +1,46 @@
+modules = ["nodejs-24", "postgresql-16"]
+
+[[artifacts]]
+id = "artifacts/api-server"
+
+[[artifacts]]
+id = "artifacts/mockup-sandbox"
+
+[deployment]
+router = "application"
+deploymentTarget = "autoscale"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+FACEBOOK_APP_ID = "4da1a82c2549399bc7b6b6abb094aec9"
+gemini_api = "AIzaSyDlJEp43pcEyAoE2UtbCXDRQDGB-is0w6I"
+VITE_SUPABASE_URL = "https://esqnvhwydzgbwhkuhvdp.supabase.co"
+Facebook_page_Id = "1058681770663533"
+AI_INTEGRATIONS_OPENAI_BASE_URL = "http://localhost:1106/modelfarm/openai"
+AI_INTEGRATIONS_OPENAI_API_KEY = "_DUMMY_API_KEY_"
+VITE_SUPABASE_ANON_SERVICE_SECRETE = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVzcW52aHd5ZHpnYndoa3VodmRwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjQzNDcsImV4cCI6MjA4OTk0MDM0N30.848v8jJd8CzoQwDECg_YHitLhrNLrVQllbX8k31JzCQ"
+_VITE_SUPABASE_ANON_PUBLIC = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVzcW52aHd5ZHpnYndoa3VodmRwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjQzNDcsImV4cCI6MjA4OTk0MDM0N30.848v8jJd8CzoQwDECg_YHitLhrNLrVQllbX8k31JzCQ"
+GPT_API_KEY = "trichyinsight"
+VITE_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_PgBwO7qeSZmB-XKn2SrvBA_GlclYAl0"
+VITE_SUPABASE_PUBLISHABLE_DEFAULT_KEY = "sb_publishable_PgBwO7qeSZmB-XKn2SrvBA_GlclYAl0"
+
+[nix]
+channel = "stable-25_05"
+
+[objectStorage]
+defaultBucketID = "replit-objstore-a5086b62-6305-402b-853a-73c60a406908"

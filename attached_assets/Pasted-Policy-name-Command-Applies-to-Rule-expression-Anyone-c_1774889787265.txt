@@ -1,0 +1,140 @@
+Policy name	Command	Applies to	Rule expression
+Anyone can read active ads	
+SELECT
+public
+Using(is_active = true)
+Authenticated users can manage ads	
+ALL
+public
+Using(auth.role() = 'authenticated'::text)
+channel_settings
+1 Policy
+Policy name	Command	Applies to	Rule expression
+Authenticated can manage channel settings	
+ALL
+authenticated
+Usingtrue
+custom_gpt_tokens
+4 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can view custom gpt tokens	
+SELECT
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can insert custom gpt tokens	
+INSERT
+authenticated
+Checkhas_role(auth.uid(), 'admin'::app_role)
+Admins can update custom gpt tokens	
+UPDATE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can delete custom gpt tokens	
+DELETE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+news_posts
+5 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can read all news	
+SELECT
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Public can read published news	
+SELECT
+authenticated
+Using(is_published = true)
+Admins can insert news	
+INSERT
+authenticated
+Checkhas_role(auth.uid(), 'admin'::app_role)
+Admins can update news	
+UPDATE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can delete news	
+DELETE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Public can read published news	
+SELECT
+anon
+Using(is_published = true)
+page_view_events
+2 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can view page views	
+SELECT
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Public can insert constrained page views	
+INSERT
+authenticated
+Check((char_length(TRIM(BOTH FROM path)) > 0) AND (char_length(path) <= 2048) AND ((viewer_id IS NULL) OR (viewer_id = auth.uid())))
+Public can insert constrained page views	
+INSERT
+anon
+Check((char_length(TRIM(BOTH FROM path)) > 0) AND (char_length(path) <= 2048) AND ((viewer_id IS NULL) OR (viewer_id = auth.uid())))
+social_publish_settings
+4 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can view social publish settings	
+SELECT
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can insert social publish settings	
+INSERT
+authenticated
+Checkhas_role(auth.uid(), 'admin'::app_role)
+Admins can update social publish settings	
+UPDATE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can delete social publish settings	
+DELETE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+user_roles
+5 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can view all roles	
+SELECT
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Users can view own roles	
+SELECT
+authenticated
+Using(auth.uid() = user_id)
+Admins can insert roles	
+INSERT
+authenticated
+Checkhas_role(auth.uid(), 'admin'::app_role)
+Admins can update roles	
+UPDATE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Admins can delete roles	
+DELETE
+authenticated
+Usinghas_role(auth.uid(), 'admin'::app_role)
+Storage
+storage.objects
+objects
+4 Policies
+Policy name	Command	Applies to	Rule expression
+Admins can upload news media	
+INSERT
+authenticated
+Check((bucket_id = 'news-media'::text) AND has_role(auth.uid(), 'admin'::app_role))
+Admins can update news media	
+UPDATE
+authenticated
+Using((bucket_id = 'news-media'::text) AND has_role(auth.uid(), 'admin'::app_role))
+Admins can delete news media	
+DELETE
+authenticated
+Using((bucket_id = 'news-media'::text) AND has_role(auth.uid(), 'admin'::app_role))
+Public can view news media	
+SELECT
+public
+Using(bucket_id = 'news-media'::text)

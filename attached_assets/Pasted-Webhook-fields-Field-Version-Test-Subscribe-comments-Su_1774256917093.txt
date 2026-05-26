@@ -1,0 +1,88 @@
+Webhook fields
+​
+Field
+Version
+Test
+Subscribe
+comments
+Subscription version selector for the comments webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+live_comments
+Subscription version selector for the live_comments webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+message_edit
+Subscription version selector for the message_edit webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+message_reactions
+Subscription version selector for the message_reactions webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+messages
+Subscription version selector for the messages webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+messaging_handover
+Subscription version selector for the messaging_handover webhook field. Set at version v25.0.
+v25.0
+​
+Test
+
+Subscribed
+messaging_optins
+Subscription version selector for the messaging_optins webhook field. Set at version v25.0.
+v25.0
+​
+Test
+
+Subscribed
+messaging_postbacks
+Subscription version selector for the messaging_postbacks webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+messaging_referral
+Subscription version selector for the messaging_referral webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+messaging_seen
+Subscription version selector for the messaging_seen webhook field. Set at version v24.0.
+v24.0
+​
+Test
+
+Subscribed
+standby
+Subscription version selector for the standby webhook field. Set at version v25.0.
+v25.0
+​
+Test
+
+Subscribed
+3. Set up Instagram business login
+Use the URL below in an anchor tag or button on your website to launch business login. To learn more about capturing access tokens and URL customization, view our developer docs.
+Embed URL
+https://www.instagram.com/oauth/authorize?force_reauth=true&client_id=1976213376265645&redirect_uri=https://trichyinsight.online/admin&response_type=code&scope=instagram_business_basic%2Cinstagram_business_manage_messages%2Cinstagram_business_manage_comments%2Cinstagram_business_content_publish%2Cinstagram_business_manage_insights
+Please also make sure to review your business login settings and provide deauthorize and data deletion request URLs before submitting for app review.

@@ -1,0 +1,106 @@
+✅ 1. உன் CMS API ready இருக்கு (confirm)
+
+உன் screenshot பார்த்தா:
+
+👉 /api/gpt/full-publish already deploy ஆயிருக்கு
+👉 Bearer auth setup இருக்கு
+👉 Replit → LIVE ✅
+
+Check this once:
+
+https://lovable-migrates.replit.app/api/gpt/full-publish
+✅ 2. GPT → CMS mapping (CRITICAL)
+
+நீ already correct structure use பண்ணற 👇
+
+await axios.post(
+  "https://lovable-migrates.replit.app/api/gpt/full-publish",
+  data,
+  {
+    headers: {
+      Authorization: `Bearer ${process.env.GPT_API_KEY}`
+    }
+  }
+);
+
+👉 இதுல முக்கியம்:
+
+data = STRICT JSON (GPT output)
+keys match ஆகணும் (title, content, summary...)
+✅ 3. CMS side (VERY IMPORTANT)
+
+உன் CMS backendல ensure பண்ணு 👇
+
+app.post("/api/gpt/full-publish", async (req, res) => {
+  const {
+    title,
+    content,
+    summary,
+    category,
+    image_prompt,
+    reel_script
+  } = req.body;
+
+  // 1. Save Article
+  const article = await db.article.create({
+    data: {
+      title,
+      content,
+      summary,
+      category,
+      status: "published"
+    }
+  });
+
+  // 2. Generate Poster (optional trigger)
+  await generatePoster(image_prompt);
+
+  // 3. Generate Reel
+  await generateReel(reel_script);
+
+  res.json({ success: true, articleId: article.id });
+});
+✅ 4. SECRET KEY match ஆகணும்
+
+Replit screenshotல பார்த்தேன் 👇
+
+👉 GPT_API_KEY set பண்ணிருக்க
+👉 அதே key தான் GPT sideலும் இருக்கணும்
+
+Mismatchனா → ❌ 401 error
+
+✅ 5. TEST (IMPORTANT)
+
+manual test பண்ணு 👇
+
+curl -X POST https://lovable-migrates.replit.app/api/gpt/full-publish \
+-H "Authorization: Bearer YOUR_KEY" \
+-H "Content-Type: application/json" \
+-d '{
+  "title": "Test News",
+  "content": "Test content",
+  "summary": "Test summary",
+  "category": "general",
+  "image_prompt": "test",
+  "reel_script": "test"
+}'
+
+👉 இதுல success வந்தா = connection DONE ✅
+
+🔥 FINAL FLOW (உன் system)
+
+👉 Cron job
+→ fetch news
+→ GPT (JSON output)
+→ axios POST
+→ CMS save
+→ poster + reel generate
+→ LIVE
+
+⚠️ Common mistakes (check once)
+
+❌ JSON parse error
+❌ API key mismatch
+❌ wrong endpoint URL
+❌ missing fields
+❌ GPT extra text (JSON break)
