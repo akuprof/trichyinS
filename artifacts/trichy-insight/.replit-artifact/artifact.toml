@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Trichy Insight"
+version = "1.0.0"
+id = "artifacts/trichy-insight"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22147
+
+[services.development]
+run = "pnpm --filter @workspace/trichy-insight run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/trichy-insight", "run", "build" ]
+publicDir = "artifacts/trichy-insight/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22147"
+BASE_PATH = "/"
